@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:51:13.603Z",
+  "generatedAt": "2026-12-11T03:21:26.843Z",
   "source": "Yahoo Finance · índices de mercado",
   "sourceUrl": "https://finance.yahoo.com/quote/%5ESPBLPGPT",
   "isDemo": false,
@@ -9,31 +9,31 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "market": "us",
-      "price": 7258.07,
-      "change": 0.99,
-      "changePercent": 0.01,
+      "price": 7046.57,
+      "change": -211.5,
+      "changePercent": -2.91,
       "currency": "USD",
-      "asOf": "2026-12-09T21:52:42.000Z"
+      "asOf": "2026-12-10T21:26:47.000Z"
     },
     {
       "symbol": "^DJI",
       "name": "Dow Jones",
       "market": "us",
-      "price": 50735.17,
-      "change": -3.63,
-      "changePercent": -0.01,
+      "price": 49148.59,
+      "change": -1586.58,
+      "changePercent": -3.13,
       "currency": "USD",
-      "asOf": "2026-12-09T21:52:59.000Z"
+      "asOf": "2026-12-10T21:31:14.000Z"
     },
     {
       "symbol": "^IXIC",
       "name": "Nasdaq Composite",
       "market": "us",
-      "price": 24063.38,
-      "change": 37.28,
-      "changePercent": 0.16,
+      "price": 23334.34,
+      "change": -729.04,
+      "changePercent": -3.03,
       "currency": "USD",
-      "asOf": "2026-12-09T22:15:59.000Z"
+      "asOf": "2026-12-10T22:15:59.000Z"
     }
   ]
 }
