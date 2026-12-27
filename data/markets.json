@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:17:39.644Z",
+  "generatedAt": "2026-12-27T16:56:27.727Z",
   "source": "Yahoo Finance · índices de mercado",
   "sourceUrl": "https://finance.yahoo.com/quote/%5ESPBLPGPT",
   "isDemo": false,
@@ -30,7 +30,7 @@
       "name": "Nasdaq Composite",
       "market": "us",
       "price": 25187.15,
-      "change": 158.19,
+      "change": 158.15,
       "changePercent": 0.63,
       "currency": "USD",
       "asOf": "2026-12-24T19:15:59.000Z"
